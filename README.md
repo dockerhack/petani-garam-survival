@@ -1,5 +1,9 @@
 # PETANI GARAM — tujuh hari matahari
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/dockerhack/petani-garam-survival/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/dockerhack/petani-garam-survival/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 Bu Lastri farms salt on Indonesia's north coast (Pantai Utara). The family plot
 is pledged against a debt of **Rp 2.400.000**, and the land auction is in
 **7 days**. Every dawn Pak Haji Mahmud phones the hut with the day's salt
@@ -81,3 +85,9 @@ screenshot scenes listed in `shots.json` by playing the real game forward.
 - `game/src/audio.js` — synthesized shore sounds (no audio files)
 
 MIT licensed. Original idea, art, sounds and names.
+
+---
+
+Built for the [make.fun best-survival-game bounty](https://make.fun/bounty/best-survival-game-20261130-2200).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=tp952n5s&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
